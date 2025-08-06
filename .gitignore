@@ -1,0 +1,25 @@
+# Ignore vendor folder (Composer dependencies)
+vendor/
+
+# Ignore config file
+config.php
+
+# Ignore environment file
+.env
+
+# Ignore log files
+*.log
+
+# Ignore cache folders
+cache/
+storage/
+
+# Ignore IDE/editor files
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Ignore OS-specific files
+.DS_Store
+Thumbs.db

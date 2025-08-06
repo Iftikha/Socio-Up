@@ -1,0 +1,9 @@
+{
+    "name": "iftik/socio-up",
+    "type": "project",
+    "require": {
+        "bramus/router": "^1.6",
+        "google/apiclient": "^2.0",
+        "phpmailer/phpmailer": "*"
+    }
+}
